@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MatrixLead - AI Lead Qualification</title>
+    <link rel="stylesheet" href="/static/style.css?v=2">
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Poppins:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+    <!-- RemixIcon CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">Matrix<span>Lead</span></div>
+        <nav>
+            <a href="#purpose">Purpose</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Matrix<span>Lead</span></h1>
+                <p class="hero-tagline">The Future of Lead Qualification</p>
+                <p class="subtitle">Let AI filter the noise so you can focus on the signal.</p>
+            </div>
+        </section>
+
+        <!-- Purpose Section -->
+        <section id="purpose" class="section-purpose">
+            <div class="container">
+                <h2>Our Purpose</h2>
+                <div class="cards-grid">
+                    <div class="card">
+                        <h3>Automated Qualification</h3>
+                        <p>Our AI agents engage with leads instantly, asking the right questions to determine their
+                            potential before they ever reach your sales team.</p>
+                    </div>
+                    <div class="card">
+                        <h3>24/7 Availability</h3>
+                        <p>Never miss a lead. MatrixLead works around the clock to ensure every prospect is attended to
+                            immediately.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Data-Driven Insights</h3>
+                        <p>Gain valuable insights into your lead sources and quality with our advanced analytics
+                            dashboard.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section-contact">
+            <div class="container">
+                <div class="contact-wrapper">
+                    <!-- Left Column: Contact Info -->
+                    <div class="contact-info">
+                        <h2 class="section-title">Keep In Touch With Us</h2>
+                        <div class="title-underline"></div>
+                        <p class="contact-desc">If you require clarifications on any of our services or the
+                            qualification process, we are happy to help.</p>
+
+                        <div class="info-list">
+                            <div class="info-item">
+                                <div class="icon-box"><i class="ri-phone-line"></i></div>
+                                <div class="info-content">
+                                    <h4>Call us on:</h4>
+                                    <p>+1 (555) 123-4567</p>
+                                </div>
+                            </div>
+
+                            <div class="info-item">
+                                <div class="icon-box"><i class="ri-mail-send-line"></i></div>
+                                <div class="info-content">
+                                    <h4>Email us at:</h4>
+                                    <p><a href="mailto:matrixlead.test@gmail.com">matrixlead.test@gmail.com</a></p>
+                                </div>
+                            </div>
+
+                            <div class="info-item">
+                                <div class="icon-box"><i class="ri-map-pin-line"></i></div>
+                                <div class="info-content">
+                                    <h4>Locate us on (HQ):</h4>
+                                    <p>Kerala, Malappuram</p>
+                                </div>
+                            </div>
+
+                            <div class="info-item">
+                                <div class="icon-box"><i class="ri-whatsapp-line"></i></div>
+                                <div class="info-content">
+                                    <h4>Connect Us on:</h4>
+                                    <p>WhatsApp</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Contact Form -->
+                    <div class="contact-form-card">
+                        <h3>Get in Touch</h3>
+                        <div class="title-underline"></div>
+
+                        <form class="contact-form" id="leadForm">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Name *</label>
+                                    <input type="text" name="name" placeholder="Name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>E-mail *</label>
+                                    <input type="email" name="email" placeholder="E-mail" required>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Phone *</label>
+                                    <input type="tel" name="phone" placeholder="Phone" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>City *</label>
+                                    <input type="text" name="city" placeholder="City" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Select Service *</label>
+                                <select name="service">
+                                    <option>Lead Qualification</option>
+                                    <option>AI Agents</option>
+                                    <option>Consulting</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Message</label>
+                                <textarea name="message" placeholder="Message" rows="4"></textarea>
+                            </div>
+
+                            <div class="form-check">
+                                <input type="checkbox" id="terms" name="terms" required>
+                                <label for="terms">By registering I accept the TnC and Privacy Policy.</label>
+                            </div>
+
+                            <!-- Fake Recaptcha -->
+                            <div class="recaptcha-box">
+                                <div class="recaptcha-content">
+                                    <input type="checkbox" id="not-robot">
+                                    <label for="not-robot">I'm not a robot</label>
+                                </div>
+                                <div class="recaptcha-logo">
+                                    <img src="https://www.gstatic.com/recaptcha/api2/logo_48.png" alt="reCAPTCHA">
+                                    <span>reCAPTCHA</span>
+                                    <small>Privacy - Terms</small>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="submit-btn">SEND MESSAGE</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 MatrixLead. All rights reserved.</p>
+    </footer>
+
+    <script src="/static/script.js"></script>
+</body>
+
+</html>
